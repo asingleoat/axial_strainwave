@@ -1,0 +1,23 @@
+import AxialHandoff.CircularFlank
+import AxialHandoff.Conjugacy
+import AxialHandoff.ContactVariation
+import AxialHandoff.Curvature
+import AxialHandoff.Envelope
+import AxialHandoff.Flank
+import AxialHandoff.Hertz
+import AxialHandoff.Kinematics
+import AxialHandoff.Mechanics
+import AxialHandoff.Novikov
+import AxialHandoff.RampFlank
+import AxialHandoff.Registration
+import AxialHandoff.Shaping
+import AxialHandoff.Spacing
+import AxialHandoff.Sinusoidal
+import AxialHandoff.SinusoidalContact
+import AxialHandoff.SinusoidalSpacing
+import AxialHandoff.Spiral
+import AxialHandoff.Stiffness
+import AxialHandoff.TransmissionError
+import AxialAudit
+
+#assert_standard_axioms AxialHandoff
