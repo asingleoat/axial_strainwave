@@ -1,3 +1,5 @@
+100% slopped up lean derivations of axial strainwave gear kinematics. presented without warranty or vouch
+
 # Axial strain-wave gear proofs
 
 Lean 4 proofs about axial strain-wave gear geometry, conjugacy, spacing
